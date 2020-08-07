@@ -61,4 +61,11 @@
   内联表单是经常需要用到的东西，也叫内嵌表单，也就是“表单中的表单”，在创建关联数据时非常有用。
   `inline_entity_form模块`提供这样的功能。
 
+
+## 管理后台
+- [adminimal_theme](https://www.drupal.org/project/adminimal_theme)  一个精美的黑色管理主题。
+- [admin_toolbar](https://www.drupal.org/project/admin_toolbar) 改进管理菜单的交互，使之更方便使用。
+- [adminimal_admin_toolbar](https://www.drupal.org/project/adminimal_admin_toolbar) 为 adminimal_theme 适配 admin_toolbar 模块。
+- [toolbar_menu](https://www.drupal.org/project/toolbar_menu) 可以方便地添加管理顶级菜单项。
+
 > 添加你认为的模块到本页面 [https://gitee.com/WeeShop/AwesomeDrupal](https://gitee.com/WeeShop/AwesomeDrupal)
