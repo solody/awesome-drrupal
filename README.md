@@ -24,7 +24,8 @@
 - flysystem_oss
 
 ## 数据导入
-- migrate_source_csv 
+- [migrate_source_csv](https://www.drupal.org/project/migrate_source_csv) 使 Drupal Core 的 Migrate 模块支持 CSV 文件导入。
+- [feeds](https://www.drupal.org/project/feeds) 使用 UI 界面管理数据导入任务。
 
 ## 开发
 - Development 
