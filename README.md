@@ -1,4 +1,7 @@
 ## 用户认证
+- [simple_oauth 模块](https://www.drupal.org/project/simple_oauth) 按
+  [OAuth 2.0 Authorization Framework RFC](https://tools.ietf.org/html/rfc6749)工业规范实现的
+  Oauth2.0服务端
 - [mail_login](https://www.drupal.org/project/mail_login)
   使用户可以使用 “邮件地址 + 密码” 的方式登录 Drupal 实例。
 - [user_phone](https://www.drupal.org/project/user_phone)
@@ -12,16 +15,27 @@
 - [mobile_number](https://www.drupal.org/project/mobile_number)
   为任意实体添加国际化手机号码字段，支持全球几乎所有国家或地区。支持使用手机短信(基于 smsframework 模块)对手机号进行验证。
 
+## 搜索
+- [search_api](https://www.drupal.org/project/search_api) 更易于使用的面向非程序员的搜索引擎。
+- [search_api_]
+
 ## 电子商务
 - Commerce
 - wechat_pay
 - alipay
 
 ## 手机短信
-- smsframework
+- [smsframework](https://www.drupal.org/project/smsframework) 提供了一个用于发送短信的接口。
+  
+  开发者可以实现自己的短信网关。提供了把手机号码字段绑定到特定`Entity Type`的功能，比如`User`。
+  开发者可以把短信发送给特定的entity，比如某个用户，也可以直接发给一个手机号码。
+  
+  此模块还提供了短信发送队列的功能，解决大量短信发送时的耗时问题，以及短信服务商的发送频率限制问题。
 
 ## 性能
 - flysystem_oss
+- [redis](https://www.drupal.org/project/redis) 把Redis作为Drupal的缓存系统，大幅提高性能
+- [memcache](https://www.drupal.org/project/memcache) 把memcache作为Drupal的缓存系统，大幅提高性能
 
 ## 数据导入
 - [migrate_source_csv](https://www.drupal.org/project/migrate_source_csv) 使 Drupal Core 的 Migrate 模块支持 CSV 文件导入。
