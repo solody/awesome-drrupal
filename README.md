@@ -1,5 +1,5 @@
 ## 用户认证
-- [simple_oauth 模块](https://www.drupal.org/project/simple_oauth) 按
+- [simple_oauth](https://www.drupal.org/project/simple_oauth) 按
   [OAuth 2.0 Authorization Framework RFC](https://tools.ietf.org/html/rfc6749)工业规范实现的
   Oauth2.0服务端
 - [mail_login](https://www.drupal.org/project/mail_login)
@@ -33,7 +33,9 @@
   此模块还提供了短信发送队列的功能，解决大量短信发送时的耗时问题，以及短信服务商的发送频率限制问题。
 
 ## 性能
-- flysystem_oss
+- [flysystem](https://www.drupal.org/project/flysystem)
+  [Flysystem](http://flysystem.thephpleague.com/) 是一个文件系统抽象层，它允许接入CDN网络文件系统，以提升文件系统性能。
+- [flysystem_aliyun_oss](https://www.drupal.org/project/flysystem_aliyun_oss) 接入阿里云对象储存服务。
 - [redis](https://www.drupal.org/project/redis) 把Redis作为Drupal的缓存系统，大幅提高性能
 - [memcache](https://www.drupal.org/project/memcache) 把memcache作为Drupal的缓存系统，大幅提高性能
 
@@ -53,5 +55,9 @@
 
 ## 解决方案
 - [rng](https://www.drupal.org/project/rng) 会议注册签到系统。
+- [inline_entity_form](https://www.drupal.org/project/inline_entity_form)
+  
+  内联表单是经常需要用到的东西，也叫内嵌表单，也就是“表单中的表单”，在创建关联数据时非常有用。
+  `inline_entity_form模块`提供这样的功能。
 
 > 添加你认为的模块到本页面 [https://gitee.com/WeeShop/AwesomeDrupal](https://gitee.com/WeeShop/AwesomeDrupal)
