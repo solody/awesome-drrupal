@@ -28,8 +28,16 @@
 - [feeds](https://www.drupal.org/project/feeds) 使用 UI 界面管理数据导入任务。
 
 ## 开发
-- Development 
+- devel 
+- devel_entity_updates
+- features
+- restui
+- toolbar_menu
 - Drupal console
-- Drush 
+- drush/drush
+- wikimedia/composer-merge-plugin
+
+## 解决方案
+- [rng](https://www.drupal.org/project/rng) 会议注册签到系统。
 
 > 添加你认为的模块到本页面 [https://gitee.com/WeeShop/AwesomeDrupal](https://gitee.com/WeeShop/AwesomeDrupal)
