@@ -17,7 +17,8 @@
 
 ## 搜索
 - [search_api](https://www.drupal.org/project/search_api) 更易于使用的面向非程序员的搜索引擎。
-- [search_api_]
+- [search_api_db](https://www.drupal.org/project/search_api_db) 使用数据库存储存 search_api 索引。
+- [search_api_solr](https://www.drupal.org/project/search_api_solr) 使用 [Apache Solr](http://lucene.apache.org/solr/) search_api 索引服务端。
 
 ## 电子商务
 - Commerce
