@@ -73,5 +73,6 @@
 - [admin_toolbar](https://www.drupal.org/project/admin_toolbar) 改进管理菜单的交互，使之更方便使用。
 - [adminimal_admin_toolbar](https://www.drupal.org/project/adminimal_admin_toolbar) 为 adminimal_theme 适配 admin_toolbar 模块。
 - [toolbar_menu](https://www.drupal.org/project/toolbar_menu) 可以方便地添加管理顶级菜单项。
+- [thunder_admin](https://www.drupal.org/project/thunder_admin) 一个为 thnder 发行版定制的精美蓝色后台主题，也可以单独使用。
 
 > 添加你认为的模块到本页面 [https://gitee.com/WeeShop/AwesomeDrupal](https://gitee.com/WeeShop/AwesomeDrupal)
