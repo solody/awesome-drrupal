@@ -11,6 +11,12 @@
   为 Drupal 实例提供 `微信登录` 的能力，支持 Drupal Web 实例 / 微信小程序 / 原生APP / 公众号H5SPA 全部应用。
 - [r4032login](https://www.drupal.org/project/r4032login)
   在用户打开没有权限的页面时，自动跳转到登录页面。
+
+## 用户界面
+
+- [we_megamenu](https://www.drupal.org/project/we_megamenu)
+  提供了可放置区块的弹出菜单。
+
 ## 字段
 - [mobile_number](https://www.drupal.org/project/mobile_number)
   为任意实体添加国际化手机号码字段，支持全球几乎所有国家或地区。支持使用手机短信(基于 smsframework 模块)对手机号进行验证。
