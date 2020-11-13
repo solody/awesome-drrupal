@@ -39,6 +39,9 @@
   
   此模块还提供了短信发送队列的功能，解决大量短信发送时的耗时问题，以及短信服务商的发送频率限制问题。
 
+## 邮件
+- [swiftmailer](https://www.drupal.org/project/swiftmailer) 为网站提供SMTP协议发送drupal系统邮件的功能。
+
 ## 性能
 - [flysystem](https://www.drupal.org/project/flysystem)
   [Flysystem](http://flysystem.thephpleague.com/) 是一个文件系统抽象层，它允许接入CDN网络文件系统，以提升文件系统性能。
