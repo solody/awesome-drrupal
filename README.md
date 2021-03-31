@@ -22,14 +22,18 @@
   为任意实体添加国际化手机号码字段，支持全球几乎所有国家或地区。支持使用手机短信(基于 smsframework 模块)对手机号进行验证。
 
 ## 搜索
-- [search_api](https://www.drupal.org/project/search_api) 更易于使用的面向非程序员的搜索引擎。
+- [search_api](https://www.drupal.org/project/search_api) 更易于使用的搜索引擎，通常取代 drupal 核心的 search 模块。
 - [search_api_db](https://www.drupal.org/project/search_api_db) 使用数据库存储存 search_api 索引。
 - [search_api_solr](https://www.drupal.org/project/search_api_solr) 使用 [Apache Solr](http://lucene.apache.org/solr/) search_api 索引服务端。
+- [facets](https://www.drupal.org/project/facets) 创建分面搜索功能，既可用于 search_api 也可以用于 drupal 核心的 search 模块。
 
 ## 电子商务
-- Commerce
-- wechat_pay
-- alipay
+- [commerce](https://www.drupal.org/project/commerce) 为 Drupal 提供了一个灵活、强大并易于扩展的电子商务核心引擎。
+- [commerce_wishlist](https://www.drupal.org/project/commerce_wishlist) 为 commerce 模块提供心愿单功能。
+- [commerce_shipping](https://www.drupal.org/project/commerce_shipping) 为 commerce 模块提供运费计算功能。
+- [commerce_stock](https://www.drupal.org/project/commerce_stock) 为 commerce 模块提供事务化的库存管理功能。
+- [wechat_pay](https://www.drupal.org/project/wechat_pay) 为 commerce 提供微信支付功能
+- [alipay](https://www.drupal.org/project/alipay) 为 commerce 提供支付宝支持功能。
 
 ## 手机短信
 - [smsframework](https://www.drupal.org/project/smsframework) 提供了一个用于发送短信的接口。
