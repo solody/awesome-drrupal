@@ -83,4 +83,18 @@
 - [thunder_admin](https://www.drupal.org/project/thunder_admin) 一个为 thnder 发行版定制的精美蓝色后台主题，也可以单独使用。
 - [gin](https://www.drupal.org/project/gin) 2019年，有一帮人认为drupal的UI过时了，成立了一个项目组，目的是做`未来的drupal的样子`，这个后台主题便是他们的作品。
 
+
+## 内容管理
+- [paragraphs](https://www.drupal.org/project/paragraphs) 提供段落化的内容管理功能，通常用来取代 body 字段。
+- [geysir](https://www.drupal.org/project/geysir) 为 paragraphs 段落提供前端的可视化编辑功能。
+
+## SEO
+- [metatag](https://www.drupal.org/project/metatag) 为 Drupal 提供站点 SEO 优化功能。
+- [yoast_seo](https://www.drupal.org/project/yoast_seo) 基于 metatag 模块，提供内容的即时 SEO 视图预览功能。
+- [facets_pretty_paths](https://www.drupal.org/project/facets_pretty_paths) 优化 facets 模块创建的分面查询地址，使它更符合 SEO 的需求。
+- [pathauto](https://www.drupal.org/project/pathauto) 提供自动创建 path 的功能，用于为内容创建优雅的有利于 SEO 的地址路径。
+
+## 菜单
+- [tb_megamenu](https://www.drupal.org/project/tb_megamenu) 强化 drupal 的菜单功能，提供所见即所得的菜单管理功能，并提供在菜单中进行布局、放置区块的功能。
+
 > 添加你认为的模块到本页面 [https://gitee.com/WeeShop/AwesomeDrupal](https://gitee.com/WeeShop/AwesomeDrupal)
