@@ -1,7 +1,6 @@
 ## 用户认证
 - [simple_oauth](https://www.drupal.org/project/simple_oauth) 按
-  [OAuth 2.0 Authorization Framework RFC](https://tools.ietf.org/html/rfc6749)工业规范实现的
-  Oauth2.0服务端
+  [OAuth 2.0 Authorization Framework RFC](https://tools.ietf.org/html/rfc6749)工业规范实现的 Oauth2.0服务端
 - [mail_login](https://www.drupal.org/project/mail_login)
   使用户可以使用 “邮件地址 + 密码” 的方式登录 Drupal 实例。
 - [user_phone](https://www.drupal.org/project/user_phone)
@@ -35,6 +34,8 @@
 - [wechat_pay](https://www.drupal.org/project/wechat_pay) 为 commerce 提供微信支付功能
 - [alipay](https://www.drupal.org/project/alipay) 为 commerce 提供支付宝支持功能。
 - [Commerce Recent Purchase Popup](https://www.drupal.org/project/commerce_recent_purchase_popup) 动态弹窗向用户展示最近成交的订单。
+- [transaction](https://www.drupal.org/project/transaction) 提供事务支持，资金记账功能。
+- [User Points](https://www.drupal.org/project/userpoints) 用户积分功能。
 
 ## 手机短信
 - [smsframework](https://www.drupal.org/project/smsframework) 提供了一个用于发送短信的接口。
@@ -73,8 +74,8 @@
 - [inline_entity_form](https://www.drupal.org/project/inline_entity_form)
   
   内联表单是经常需要用到的东西，也叫内嵌表单，也就是“表单中的表单”，在创建关联数据时非常有用。
-  `inline_entity_form模块`提供这样的功能。
-
+  `inline_entity_form模块`提供这样的功能。
+- [quiz](https://www.drupal.org/project/quiz) 测验考试系统。
 
 ## 管理后台
 - [adminimal_theme](https://www.drupal.org/project/adminimal_theme)  一个精美的黑色管理主题。
