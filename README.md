@@ -34,6 +34,7 @@
 - [commerce_stock](https://www.drupal.org/project/commerce_stock) 为 commerce 模块提供事务化的库存管理功能。
 - [wechat_pay](https://www.drupal.org/project/wechat_pay) 为 commerce 提供微信支付功能
 - [alipay](https://www.drupal.org/project/alipay) 为 commerce 提供支付宝支持功能。
+- [Commerce Recent Purchase Popup](https://www.drupal.org/project/commerce_recent_purchase_popup) 动态弹窗向用户展示最近成交的订单。
 
 ## 手机短信
 - [smsframework](https://www.drupal.org/project/smsframework) 提供了一个用于发送短信的接口。
