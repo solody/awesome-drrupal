@@ -19,6 +19,8 @@
 ## 字段
 - [mobile_number](https://www.drupal.org/project/mobile_number)
   为任意实体添加国际化手机号码字段，支持全球几乎所有国家或地区。支持使用手机短信(基于 smsframework 模块)对手机号进行验证。
+- [h5p](https://www.drupal.org/project/h5p)
+  把一个 HTML5 应用作为字段，可用的应用类型有 可交互视频、问答、拖放问答、多选问答、棋盘游戏、幻灯片、抽字卡等。
 
 ## 搜索
 - [search_api](https://www.drupal.org/project/search_api) 更易于使用的搜索引擎，通常取代 drupal 核心的 search 模块。
@@ -76,6 +78,7 @@
   内联表单是经常需要用到的东西，也叫内嵌表单，也就是“表单中的表单”，在创建关联数据时非常有用。
   `inline_entity_form模块`提供这样的功能。
 - [quiz](https://www.drupal.org/project/quiz) 测验考试系统。
+- [Course](https://www.drupal.org/project/course) 在线课程学习系统。
 
 ## 管理后台
 - [adminimal_theme](https://www.drupal.org/project/adminimal_theme)  一个精美的黑色管理主题。
