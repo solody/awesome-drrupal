@@ -38,6 +38,7 @@
 - [Commerce Recent Purchase Popup](https://www.drupal.org/project/commerce_recent_purchase_popup) 动态弹窗向用户展示最近成交的订单。
 - [transaction](https://www.drupal.org/project/transaction) 提供事务支持，资金记账功能。
 - [User Points](https://www.drupal.org/project/userpoints) 用户积分功能。
+- [Commerce Funds](https://www.drupal.org/project/commerce_funds) 钱包功能，可充值、提现、用户间转账，可用于消费支付。
 
 ## 手机短信
 - [smsframework](https://www.drupal.org/project/smsframework) 提供了一个用于发送短信的接口。
